@@ -1,0 +1,315 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.en-tete {
+  width: 100%;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.logo-nomprenom {
+  font-size: 25px;
+  color: lightseagreen;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.logo-nomprenom:hover {
+  color: orangered;
+  transform: scale(1.1);
+}
+
+.menu-deroulant {
+  display: flex;
+  gap: 20px;
+}
+
+.menu-deroulant a {
+  font-size: 18px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu-deroulant a:hover {
+  color: orangered;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: white;
+}
+
+/* SECTION MAIN */
+.contenu-main {
+  width: 100%;
+  padding: 40px 20px;
+}
+
+.main-banire {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.image-main {
+  max-width: 250px;
+  height: auto;
+}
+
+.main-text {
+  max-width: 500px;
+  text-align: center;
+}
+
+.button-main {
+  padding: 10px 20px;
+  background-color: lightseagreen;
+  border-radius: 7px;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 15px;
+  border: none;
+}
+
+.button-main:hover {
+  background-color: rgb(195, 64, 64);
+}
+
+.button-main a {
+  text-decoration: none;
+  color: white;
+}
+
+/* SECTION A PROPOS */
+.contenu-apropos {
+  background-color: aliceblue;
+  padding: 40px 20px;
+}
+
+.titre-apropos {
+  text-align: center;
+  color: lightseagreen;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.parti-apropos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.prgrph-apropos {
+  max-width: 500px;
+  text-align: justify;
+}
+
+.image-diplomes {
+  border-radius: 50%;
+  box-shadow: 0 3px 20px lightseagreen;
+  max-width: 200px;
+  height: auto;
+}
+
+/* SECTION PROJETS */
+.contenu-projets {
+  padding: 40px 20px;
+}
+
+.titre-projet {
+  text-align: center;
+  color: lightseagreen;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.card-projet {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.box {
+  background-color: rgb(204, 231, 229);
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgb(0, 0, 0, 0.2);
+}
+
+.btn-projet {
+  padding: 8px 15px;
+  background-color: lightseagreen;
+  border-radius: 7px;
+  border: none;
+  margin-top: 10px;
+}
+
+.btn-projet:hover {
+  background-color: rgb(195, 64, 64);
+}
+
+.btn-projet a {
+  text-decoration: none;
+  color: white;
+}
+
+/* SECTION COMPETENCES */
+.cptences {
+  background-color: aliceblue;
+  padding: 40px 20px;
+}
+
+h2 {
+  text-align: center;
+  color: lightseagreen;
+  margin-bottom: 30px;
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.skills-box h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.skill {
+  margin-bottom: 15px;
+}
+
+.skill-name {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.progress-bar {
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 8px;
+}
+
+.progress {
+  height: 8px;
+  background: #16c2a3;
+  width: 0;
+  transition: width 1s ease-in-out;
+}
+
+.gestion { width: 65%; }
+.resolution { width: 45%; }
+.adaptabilite { width: 70%; }
+.html { width: 65%; }
+.css { width: 55%; }
+.js { width: 45%; }
+.vscode { width: 60%; }
+
+/* SECTION FORMULAIRE */
+.formulaire {
+  background-color: black;
+  padding: 40px 20px;
+}
+
+.titre-form {
+  text-align: center;
+  font-size: 20px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  color: #ccc;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #16c2a3;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: orangered;
+}
+
+/* FOOTER */
+.peid-page {
+  background-color: #16c2a3;
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: #0e76a8; /* Couleur LinkedIn */
+  text-decoration: none;
+  font-size: 18px;
+  margin-left: 10px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .menu-deroulant {
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    background: rgba(0,0,0,0.95);
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    padding: 10px;
+  }
+
+  .menu-deroulant.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}

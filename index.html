@@ -1,0 +1,170 @@
+
+   <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portefolio</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="en-tete">
+    <a href="#" class="logo-nomprenom"><span style="color: white;">DIANGO</span>DIEYNABA</a>
+    <div class="hamburger">&#9776;</div> 
+    <nav class="menu-deroulant">
+      <a href="acceuil.html">Accueil</a>
+      <a href="apropos.html">A-propos</a>
+      <a href="projets.html">Projets</a>
+      <a href="competences.html">Compétences</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  
+  <!-- SECTION BANNIERE -->
+  <section class="contenu-main">
+    <div class="main-banire">
+      <div class="main-text">
+        <p>Je suis <span style="color: lightseagreen; font-size: 20px; font-weight: bold;">DIEYNABA</span>, 
+          une développeuse débutante passionnée par le web. <br>
+          J'apprends les bases du HTML/CSS et JavaScript pour créer mes propres projets.</p>
+        <button class="button-main">
+          <a href="projets.html">Mes Projets</a>
+        </button>
+      </div>
+      <img src="5d87add32e53e7171ee63f05f342e677-removebg-preview.png" alt="photo de profil" class="image-main">
+    </div>
+  </section>
+
+  <!-- SECTION APROPOS -->
+  <section class="contenu-apropos">
+    <h1 class="titre-apropos">À propos</h1>
+    <div class="parti-apropos">
+      <p class="prgrph-apropos">
+        Je réponds au nom de <span style="color: lightseagreen; font-size: 20px; font-weight: bold;">DIEYNABA</span>.  
+        Je suis passionnée par tout ce qui touche au numérique et chaque jour est pour moi une source de motivation
+        afin de renforcer mes compétences techniques en développement web (HTML, CSS, JavaScript).
+      </p>
+      <div class="contenu-diplomes">
+        <img src="18d6dd17-f478-4c10-b21a-a65ec704d1b6-removebg-preview (3).png" alt="Diplôme" class="image-diplomes">
+      </div>
+    </div>        
+  </section>
+
+  <!-- SECTION PROJETS -->
+  <section class="contenu-projets">
+    <h1 class="titre-projet">Projets</h1>
+    <div class="card-projet">
+      <p class="box">Page web de statistique <br> Réalisée en HTML/CSS <br>
+        <button class="btn-projet"><a href="projet.html">Voir projet</a></button>
+      </p>
+      <p class="box">Page web vitrine <br> Réalisée en HTML/CSS <br>
+        <button class="btn-projet"><a href="projet.html">Voir projet</a></button>
+      </p>
+      <p class="box">Portfolio personnel <br> Réalisé en HTML/CSS/JS <br>
+        <button class="btn-projet"><a href="projet.html">Voir projet</a></button>
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION COMPETENCES -->
+  <section class="cptences">
+    <h2>Mes Compétences</h2>
+    <div class="skills-container">
+      <!-- Soft Skills -->
+      <div class="skills-box">
+        <h3>Soft Skills</h3>
+        <div class="skill">
+          <div class="skill-name">Outils collaboratifs</div>
+          <div class="progress-bar"><div class="progress gestion"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Résolution de problème</div>
+          <div class="progress-bar"><div class="progress resolution"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Adaptabilité</div>
+          <div class="progress-bar"><div class="progress adaptabilite"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Confiance en soi</div>
+          <div class="progress-bar"><div class="progress adaptabilite"></div></div>
+        </div>
+      </div>
+      <!-- Hard Skills -->
+      <div class="skills-box">
+        <h3>Hard Skills</h3>
+        <div class="skill">
+          <div class="skill-name">HTML</div>
+          <div class="progress-bar"><div class="progress html"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">CSS</div>
+          <div class="progress-bar"><div class="progress css"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">JavaScript</div>
+          <div class="progress-bar"><div class="progress js"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">VS Code</div>
+          <div class="progress-bar"><div class="progress vscode"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-name">CANVA</div>
+          <div class="progress-bar"><div class="progress vscode"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-name">DESIGN</div>
+          <div class="progress-bar"><div class="progress vscode"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION FORMULAIRE -->
+  <section class="formulaire">
+    <h1 class="titre-form">
+      N'hésitez pas à me <span style="color: #16c2a3; font-size: 20px; font-weight: bold;">contacter</span> 
+      pour plus d'informations
+    </h1>
+    <form action="mailto:dieynadiango@gmail.com" method="post" enctype="text/plain">
+      <label for="nom">Nom :</label>
+      <input type="text" id="nom" name="nom" required />
+
+      <label for="email">Email :</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="message">Message :</label>
+      <textarea id="message" name="message" required></textarea>
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="peid-page">
+      <p>&copy; 2025 FORMATION D-CLIC</p> 
+       <a href="http://www.linkedin.com/in/dieynaba-diango-1223182bb" target="_blank">
+    <i class="fab fa-linkedin"></i> LinkedIn
+  </a>
+      
+    </div>
+  </footer>
+
+  <!-- SCRIPT pour menu hamburger -->
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const menu = document.querySelector('.menu-deroulant');
+
+    hamburger.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
